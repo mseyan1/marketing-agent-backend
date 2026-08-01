@@ -1,0 +1,14 @@
+{
+  "name": "marketing-agent-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI Marketing Agent — handles Vercel deployments",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
